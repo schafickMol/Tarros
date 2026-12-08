@@ -1,0 +1,946 @@
+{
+  "restaurant": {
+    "name": "Tarros",
+    "logoWordmark": "/logo-tarros.svg",
+    "tagline": "Tacos al momento, antojitos y tarros bien fríos",
+    "hours": "Lun - Vie: 11:00 AM - 10:00 PM · Sáb: 9:00 AM - 10:00 PM"
+  },
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Carlos Valle",
+      "branch": "Garden Mall",
+      "rating": 5,
+      "comment": "Comida excelente, servicio perfecto. Me trataron con amor, cariño y estuvieron atento a todo lo que pedía.."
+    },
+    {
+      "id": "rev-2",
+      "author": "Edrei Ochoa",
+      "branch": "Garden Mall",
+      "rating": 5,
+      "comment": "Excelente atención 10/10, La comida es deliciosa y el ambiente muy familiar. Recomendado ✨."
+    },
+    {
+      "id": "rev-3",
+      "author": "Evelyn Contreras",
+      "branch": "Garden Mall",
+      "rating": 5,
+      "comment": "La atención muy buena y la comida también, muy rica! La sopa de tortilla de las mejores que hay en San Miguel. Súper recomendado 👍🏽."
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": "promo-lunes",
+      "dayOfWeek": 1,
+      "tag": "Promo de Hoy · Lunes",
+      "title": "Lunes de Burrito a $5",
+      "subtitle": "Burrito grande con carne a tu eleccion a solo $5.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=1200&q=85",
+      "targetCategory": "burritos",
+      "action": "promociones"
+    },
+    {
+      "id": "promo-martes",
+      "dayOfWeek": 2,
+      "tag": "Promo de Hoy · Martes",
+      "title": "Martes de Bebidas al 2x1",
+      "subtitle": "Pide un tarro preparado, michelada o agua fresca y llévate el segundo gratis.",
+      "image": "/images/tacos1.jpg",
+      "action": "promociones"
+    },
+    {
+      "id": "promo-miercoles",
+      "dayOfWeek": 3,
+      "tag": "Promo de Hoy · Miércoles",
+      "title": "Miércoles de Tacos a $1",
+      "subtitle": "Tacos individuales de res, pollo o carnitas a $1.00 durante todo el día.",
+      "image": "/images/tacos2.jpg",
+      "targetCategory": "tacos",
+      "action": "promociones"
+    },
+    {
+      "id": "promo-jueves",
+      "dayOfWeek": 4,
+      "tag": "Promo de Hoy · Jueves",
+      "title": "Jueves de Aleros",
+      "subtitle": "10 tacos surtidos, orden de nachos con queso y 4 bebidas para compartir.",
+      "image": "/images/tacos3.jpg",
+      "action": "promociones"
+    },
+    {
+      "id": "promo-viernes",
+      "dayOfWeek": 5,
+      "tag": "Promo de Hoy · Viernes",
+      "title": "Viernes de Cantaritos 2x$5",
+      "subtitle": "Dos cantaritos tradicionales de barro con cítricos frescos y tequila por $5.",
+      "image": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=1200&q=85",
+      "targetCategory": "bar",
+      "action": "promociones"
+    },
+    {
+      "id": "slide-general-1",
+      "tag": "La Especialidad",
+      "title": "Tacos al momento y Tarros bien fríos",
+      "subtitle": "Tortillas recién hechas y cortes preparados al instante en San Miguel.",
+      "image": "/images/tacos2.jpg",
+      "action": "menu"
+    }
+  ],
+  "contact": {
+    "whatsappNumber": "50372924880",
+    "cellDisplay": "7292-4880",
+    "landlineDisplay": "2697-2879",
+    "whatsappDefaultMessage": "Hola Tarros, me gustaría hacer una consulta.",
+    "pedidosYaUrl": "https://www.pedidosyasv.com.sv/restaurantes/san-miguel/tarros-4149e65d-b217-4de6-bbd5-6ffea79c712c-menu",
+    "locations": [
+      {
+        "id": "principal",
+        "name": "Tarros Restaurante Principal",
+        "address": "C. Comercial Garden Mall, San Miguel",
+        "schedule": "Todos los días · 10:00 AM - 9:00 PM",
+        "mapsUrl": "https://maps.app.goo.gl/7ZkYFGF4xfVSRQSx8"
+      },
+      {
+        "id": "express",
+        "name": "Tarros Express",
+        "address": "Frente a la feria, local ex Zona Zero",
+        "schedule": "Todos los días · 10:00 AM - 9:00 PM",
+        "mapsUrl": "https://maps.app.goo.gl/yXJKPXUX7BewkwJZA"
+      }
+    ],
+    "socials": {
+      "facebook": "https://www.facebook.com/profile.php?id=61582299244501",
+      "instagram": "https://www.instagram.com/tacostarros.sv/",
+      "tiktok": "https://www.tiktok.com/@tacostarros.sv?lang=es-419"
+    }
+  },
+  "gallery": [
+    {
+      "id": "gal-garden",
+      "title": "Garden Mall",
+      "logo": "/images/logo-garden.webp",
+      "images": [
+        "/images/galeria/garden-1.webp",
+        "/images/galeria/garden-2.webp"
+      ]
+    },
+    {
+      "id": "gal-express",
+      "title": "Express",
+      "logo": "/images/logo-express.webp",
+      "images": [
+        "/images/Express.webp",
+        "/images/Express.webp"
+      ]
+    },
+    {
+      "id": "gal-jalu",
+      "title": "Jalu",
+      "logo": "/images/logo-jalu.webp",
+      "images": [
+        "/images/galeria/jalu-1.webp",
+        "/images/galeria/jalu-2.webp"
+      ]
+    }
+  ],
+  "eventPhotos": [
+    {
+      "id": "ev-1",
+      "image": "/images/Evento1.webp"
+    },
+    {
+      "id": "ev-2",
+      "image": "/images/Evento2.webp"
+    },
+    {
+      "id": "ev-3",
+      "image": "/images/Evento3.webp"
+    }
+  ],
+  "categories": [
+    {
+      "id": "entradas",
+      "name": "Entradas",
+      "image": "/images/Entradas.webp",
+      "imagePosition": "50% 80%",
+      "items": [  
+        {
+          "id": "ent-nachos",
+          "name": "Nachos",
+          "price": 6.99,
+          "description": "Crujientes Totopos de maíz bañados en salsa verde, frijoles, crema, pico de gallo, queso rallado y su especialidad de carne.",
+          "image": "/images/Nachos.webp",
+          "imagePosition": "50% 60%",
+          "variants": [
+            {
+              "name": "Nacho Medio",
+              "price": 6.99,
+              "image": "/images/Nachos.webp",
+              "description": "Crujientes Totopos de maíz bañados en salsa verde, frijoles, crema, pico de gallo, queso rallado y su especialidad de carne. Lengua +$1.00."
+            },
+            {
+              "name": "Nacho Grande",
+              "price": 10.99,
+              "image": "/images/Nachos.webp",
+              "description": "Crujientes Totopos de maíz bañados en salsa verde, frijoles, crema, pico de gallo, queso rallado y su especialidad de carne. Lengua +$1.25."
+            }
+          ]
+        },
+        {
+          "id": "ent-chicharron",
+          "name": "Chicharrón",
+          "price": 8.99,
+          "description": "Chicharrón de cerdo perfectamente sazonado y frito acompañado de guacamole fresco, cebolla roja encurtida y totopos de maíz.",
+          "imagePosition": "50% 60%",
+          "image": "/images/Chicharrones.webp"
+        },
+        {
+          "id": "ent-comadres",
+          "name": "Las Comadres",
+          "price": 6.99,
+          "description": "3 tostadas de maíz con una capa de frijoles, tinga de pollo, lechuga, crema, queso rallado y cebolla encurtida.",
+          "image": "/images/Comadres.webp"
+        },
+        {
+          "id": "ent-compadres",
+          "name": "Los Compadres",
+          "price": 7.99,
+          "description": "Salsa de la casa, guacamole fresco, frijoles refritos y totopos de maíz.",
+          "imagePosition": "50% 58%",
+          "image": "/images/Compadres.webp"
+        },
+        {
+          "id": "ent-esquite",
+          "name": "Esquite",
+          "price": 5.99,
+          "description": "El clásico antojo callejero Mexicano. Granos de maíz dulce salteados en mantequilla. Coronados con una suave capa de mayonesa, queso desmoronado, limón fresco y tajín. Una explosión de sabores dulces, salados y picantes.",
+          "image": "/images/esquite.webp"
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "name": "Tacos",
+      "image": "/images/Tacos.webp",
+      "items": [
+        {
+          "id": "tac-unidad",
+          "name": "Tacos (Unidad)",
+          "price": 1.99,
+          "description": "Desde los auténticos sabores en nuestras carnes hasta los tradicionales platos típicos taqueros, cada detalle está pensado para acercarte a México. Precio es por unidad. Servidos con cilantro y cebolla.",
+          "image": "/images/Tacos.webp",
+          "variants": [
+            {
+              "name": "Pastor",
+              "price": 1.99,
+              "image": "/images/Pastor.webp",
+              "description": "Carne de cerdo adobada al estilo tradicional mexicano. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Carnitas",
+              "price": 1.99,
+              "image": "/images/Carnitas.webp",
+              "description": "Suave carne de cerdo cocinada lentamente. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Chorizo",
+              "price": 1.99,
+              "image": "/images/Chorizo.webp",
+              "description": "Chorizo mexicano (cerdo/res) sazonado a la plancha. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Pollo",
+              "price": 1.99,
+              "image": "/images/Pollo.webp",
+              "description": "Pechuga de pollo sazonada a la plancha. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Bistec",
+              "price": 2.25,
+              "image": "/images/Bistec.webp",
+              "description": "Corte de res jugoso a la plancha. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Suadero",
+              "price": 2.25,
+              "image": "/images/Suadero.webp",
+              "description": "Suadero de res tierno y jugoso. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Lengua",
+              "price": 2.75,
+              "image": "/images/Lengua.webp",
+              "description": "Suave lengua de res cocinada lentamente. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Campechano (Chorizo y Suadero)",
+              "price": 2.50,
+              "image": "/images/taco-campechano-suadero.webp",
+              "description": "Combinación de chorizo mexicano y suadero de res. Precio es por unidad. Servidos con cilantro y cebolla."
+            },
+            {
+              "name": "Campechano (Chorizo y Bistec)",
+              "price": 2.50,
+              "image": "/images/taco-campechano-bistec.webp",
+              "description": "Combinación de chorizo mexicano y bistec de res. Precio es por unidad. Servidos con cilantro y cebolla."
+            }
+          ]
+        },
+        {
+          "id": "tac-taquiza",
+          "name": "Taquiza (Para compartir)",
+          "price": 27.00,
+          "badge": "Para compartir",
+          "description": "Uno lleva a otro... Y así se arma la taquiza. Hechos para compartir y combinarlos a tu manera. Servidos con cebolla, cilantro, rábano y pepino.",
+          "image": "/images/Taquiza.webp",
+          "variantGroups": [
+            {
+              "name": "La Clásica",
+              "image": "/images/Taquiza.webp",
+              "description": "Uno lleva a otro... Y así se arma la taquiza. Hechos para compartir y combinarlos a tu manera. Carnes: Pastor, Carnitas, Pollo o Chorizo. Servidos con cebolla, cilantro, rábano y pepino.",
+              "sizes": [
+                { "label": "15 Tacos", "price": 27.00 },
+                { "label": "20 Tacos", "price": 35.00 },
+                { "label": "30 Tacos", "price": 50.00 }
+              ]
+            },
+            {
+              "name": "La Completa",
+              "image": "/images/Taquiza.webp",
+              "description": "Uno lleva a otro... Y así se arma la taquiza. Carnes: Pastor, Carnitas, Pollo, Chorizo, Bistec, Suadero y Lengua (*Máximo 5 tacos de Bistec, 5 de Suadero y 5 de lengua por orden). Servidos con cebolla, cilantro, rábano y pepino.",
+              "sizes": [
+                { "label": "15 Tacos", "price": 30.00 },
+                { "label": "20 Tacos", "price": 39.00 },
+                { "label": "30 Tacos", "price": 58.00 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tac-especialidad",
+          "name": "Tacos de Especialidad",
+          "price": 12.99,
+          "badge": "Especialidad",
+          "description": "Orden de 3 tacos de especialidad con tortilla de maíz y costra de queso.",
+          "image": "/images/Especialidad.webp",
+          "variants": [
+            {
+              "name": "Los Culpables (Orden de 3 tacos)",
+              "price": 14.99,
+              "image": "/images/Culpables.webp",
+              "description": "Tortilla de maíz, costra de queso, jalapeño relleno de queso fundido, tiras de lomo de res y salsa tarros. ¿SIN CULPA? Pídelos sin Jalapeño."
+            },
+            {
+              "name": "Los Coquetos (Orden de 3 tacos)",
+              "price": 12.99,
+              "image": "/images/Coquetos.webp",
+              "description": "Tortilla de maíz, costra de queso, frijoles refritos, carnitas o pollo coronados con guacamole y el toque fresco de cebolla roja encurtida."
+            },
+            {
+              "name": "Los Atrevidos (Orden de 3 tacos)",
+              "price": 14.99,
+              "image": "/images/Atrevidos.webp",
+              "description": "Tortilla de maíz, costra de queso, camarones sazonados a la plancha salteados con vegetales y salsa tarros."
+            }
+          ]
+        },
+        {
+          "id": "tac-ahogados",
+          "name": "Los Ahogados (Orden de 4 tacos)",
+          "price": 12.99,
+          "badge": "Especialidad",
+          "description": "Tortilla de maíz dorados rellenos de carnitas o pollo, bañados con salsa caliente de la casa.",
+          "imagePosition": "50% 70%",
+          "image": "/images/TacosAhogados.webp"
+        }
+      ]
+    },
+    {
+      "id": "burritos",
+      "name": "Burritos",
+      "image": "/images/burritos.webp",
+      "imagePosition": "50% 60%",
+      "items": [
+        {
+          "id": "bur-clasico",
+          "name": "Burrito (Tradicional / El Grande)",
+          "price": 6.99,
+          "description": "Tortilla harina de trigo rellena con carne de su elección, queso fundido y frijoles. Lengua $1.25 adicional.",
+          "image": "/images/Burrito.webp",
+          "variants": [
+            {
+              "name": "Tradicional",
+              "price": 6.99,
+              "image": "/images/Burrito.webp",
+              "description": "Tortilla harina de trigo mediana, rellena con carne de su elección, queso fundido, frijoles, cebolla y cilantro. Lengua $1.25 adicional."
+            },
+            {
+              "name": "El Grande",
+              "price": 8.99,
+              "image": "/images/Burrito.webp",
+              "description": "Tortilla harina de trigo grande, rellena con carne de su elección, queso fundido, frijoles, arroz, crema, lechuga y pico de gallo. Lengua $1.25 adicional."
+            }
+          ]
+        },
+        {
+          "id": "bur-colado",
+          "name": "El Colado (Típico Migueleño)",
+          "price": 7.99,
+          "description": "Tortilla harina de trigo grande, rellena con huevo picado, queso, crema, frijoles, aguacate y plátano frito. (Opciones de huevo: simple, con vegetales o jamón).",
+          "imagePosition": "50% 68%",
+          "image": "/images/Colado.webp"
+        },
+        {
+          "id": "bur-aguacatero",
+          "name": "El Aguacatero",
+          "price": 8.99,
+          "description": "Tortilla harina de trigo grande enrollada, rellena con carne de su elección, queso fundido, frijoles, arroz y aguacate. Lengua $1.25 adicional.",
+          "imagePosition": "50% 68%",
+          "image": "/images/Aguacatero.webp"
+        },
+        {
+          "id": "bur-ahogado",
+          "name": "Ahogado",
+          "price": 8.99,
+          "description": "Tortilla harina de trigo mediana enrollada, rellena con su opción de carnitas, bistec o pollo, queso fundido, frijoles, cebolla y cilantro cubierto con nuestra salsa caliente y crema.",
+          "imagePosition": "50% 60%",
+          "image": "/images/BurritoAhogado.webp"
+        }
+      ]
+    },
+    {
+      "id": "sabores-mexico",
+      "name": "Sabores de México",
+      "image": "/images/sabores-mexico.webp",
+      "imagePosition": "50% 63%",
+      "items": [
+        {
+          "id": "sab-sope",
+          "name": "Sope (unidad)",
+          "price": 4.99,
+          "description": "Sope tradicional con base de tortilla de maíz frita, cubierto con frijoles, carne de elección, lechuga, queso y crema. Lengua $1.00 adicional. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/Sope.webp",
+          "variants": [
+            { "name": "Sencillo", "price": 4.99 },
+            { "name": "Completo (+$3.50)", "price": 8.49 }
+          ]
+        },
+        {
+          "id": "sab-flautas",
+          "name": "Flautas (Orden de 4)",
+          "price": 7.99,
+          "description": "Tortillas de maíz fritas enrolladas rellenas de tinga de pollo o res, servidas con lechuga fresca, salsa verde, crema, queso y pico de gallo. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/Flautas.webp",
+          "variants": [
+            { "name": "Sencillo", "price": 7.99 },
+            { "name": "Completo (+$3.50)", "price": 11.49 }
+          ]
+        },
+        {
+          "id": "sab-gorditas",
+          "name": "Gorditas (unidad)",
+          "price": 5.99,
+          "description": "Tortilla de maíz frita rellena con su carne de especialidad, lechuga, queso y crema. Lengua $1.00 adicional. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/Gorditas.webp",
+          "variants": [
+            { "name": "Sencillo", "price": 5.99 },
+            { "name": "Completo (+$3.50)", "price": 9.49 }
+          ]
+        },
+        {
+          "id": "sab-quesadilla",
+          "name": "Quesadilla",
+          "price": 7.99,
+          "description": "Tortilla harina de trigo grande, rellena con queso y su especialidad de carne. Servida con crema, cebolla encurtida roja y su opción de pico de gallo o guacamole. Lengua $1.25 adicional. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/Quesadilla.webp",
+          "variants": [
+            { "name": "Sencilla", "price": 7.99 },
+            { "name": "Completa (+$3.50)", "price": 11.49 }
+          ]
+        },
+        {
+          "id": "sab-huarache",
+          "name": "Huarache (unidad)",
+          "price": 7.99,
+          "description": "Tortilla de maíz frita en forma de huarache, costra de queso, su carne de especialidad, cubierto con lechuga, crema y queso. Lengua $1.25 adicional. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/Huarache.webp",
+          "variants": [
+            { "name": "Sencillo", "price": 7.99 },
+            { "name": "Completo (+$3.50)", "price": 11.49 }
+          ]
+        },
+        {
+          "id": "sab-gringa",
+          "name": "Gringa",
+          "price": 5.99,
+          "description": "Tortilla harina de trigo mediana rellena con queso mozzarella y su especialidad de carne. Lengua $1.00 adicional. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/gringa.webp",
+          "variants": [
+            { "name": "Sencilla", "price": 5.99 },
+            { "name": "Completa (+$3.50)", "price": 9.49 }
+          ]
+        },
+        {
+          "id": "sab-alambre",
+          "name": "Alambre El Clásico",
+          "price": 10.99,
+          "description": "Una delicia de sabores. Cebolla, chile verde asado, queso fundido, tocino y su elección de carne, servido sobre tabla caliente acompañado de 5 tortillas de maíz. Lengua $1.25 adicional. Hazlo completo por +$3.50 (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/Alambres.webp",
+          "variants": [
+            { "name": "Sencillo", "price": 10.99 },
+            { "name": "Completo (+$3.50)", "price": 14.49 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tortas-sopas",
+      "name": "Tortas y Sopas",
+      "image": "/images/tortas.webp",
+      "imagePosition": "50% 60%",
+      "items": [
+        {
+          "id": "tor-tarros",
+          "name": "Torta Tarros",
+          "price": 6.99,
+          "description": "Delicioso pan estilo Mexicano, relleno de jugosa carne de su elección, mantequilla de ajo, costra de queso, mayonesa, guacamole, cebolla asada y tomate.",
+          "image": "/images/Torta.webp",
+          "variants": [
+            {
+              "name": "Torta pequeña",
+              "price": 6.99,
+              "description": "Delicioso pan estilo Mexicano, relleno de jugosa carne de su elección, mantequilla de ajo, costra de queso, mayonesa, guacamole, cebolla asada y tomate. Lengua $1.00 adicional."
+            },
+            {
+              "name": "Torta grande",
+              "price": 8.99,
+              "description": "Delicioso pan estilo Mexicano, relleno de jugosa carne de su elección, mantequilla de ajo, costra de queso, mayonesa, guacamole, cebolla asada y tomate. Lengua $1.25 adicional."
+            }
+          ]
+        },
+        {
+          "id": "tor-ahogada",
+          "name": "Torta Ahogada",
+          "price": 8.99,
+          "description": "Carnitas / Pollo / Bistec. Pan telera pequeño semi tostado, costra de queso fundido, mayonesa, cebolla asada y su selección de carne cubierto de salsa caliente de la casa con crema y cilantro. Lengua $1.00 adicional.",
+          "image": "/images/TortaAhogada.webp"
+        },
+        {
+          "id": "sop-tortilla",
+          "name": "Sopa de Tortilla",
+          "price": 5.50,
+          "description": "Exquisita sopa a base de tomate y tortilla de maíz servida con queso, crema, aguacate, cilantro y totopos de maíz.",
+          "imagePosition": "50% 60%",
+          "image": "/images/SopaTortillas.webp",
+          "variants": [
+            { "name": "Sopa pequeña", "price": 5.50 },
+            { "name": "Sopa grande", "price": 7.50 }
+          ]
+        },
+        {
+          "id": "sop-pozole",
+          "name": "Pozole Rojo Mexicano",
+          "price": 6.50,
+          "badge": "Sujeto a disponibilidad",
+          "description": "Tradicional caldo Mexicano con granos de maíz cacahuazintle con jugosa carne de cerdo, sazonado con una mezcla de chiles, servido con repollo, rábanos, cebolla, cilantro y crujientes totopos. Sujeto a disponibilidad.",
+          "image": "/images/pozole.webp",
+          "variants": [
+            { "name": "Pozole pequeño", "price": 6.50 },
+            { "name": "Pozole grande", "price": 8.50 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnes",
+      "name": "Carnes",
+      "image": "/images/carnes.webp",
+      "imagePosition": "50% 70%",
+      "items": [
+        {
+          "id": "car-patron",
+          "name": "El Patrón",
+          "price": 14.99,
+          "description": "Suave y jugoso corte de res cocinado al término perfecto. Acompañado de arroz blanco esponjoso, frijoles refritos, vegetales mixtos al vapor y deliciosa salsa crema jalapeño.",
+          "image": "/images/ElPatron.webp",
+          "imagePosition": "50% 68%",
+          "variants": [
+            { "name": "6 onz", "price": 14.99 },
+            { "name": "8 onz", "price": 17.99 }
+          ]
+        },
+        {
+          "id": "car-dona",
+          "name": "La Doña",
+          "price": 15.99,
+          "description": "Jugosa pechuga de pollo a la plancha marinada con especias de la casa. Se sirve acompañada de arroz blanco, frijoles refritos, vegetales al vapor y deliciosa salsa crema jalapeño.",
+          "image": "/images/LaDoña.webp",
+          "imagePosition": "50% 70%"
+        }
+      ]
+    },
+    {
+      "id": "bowls",
+      "name": "Bowls",
+      "image": "/images/bowls.webp",
+      "imagePosition": "50% 65%",
+      "items": [
+        {
+          "id": "bow-fiesta",
+          "name": "Bowl Fiesta Mexicana",
+          "price": 9.99,
+          "description": "Pechuga de pollo a la plancha, servida sobre una cama de lechuga, arroz, maíz dulce, repollo morado, zanahoria, tomate y guacamole. Acompañado con 1 tortilla con queso derretido y aderezo de su elección. Aderezos: Ranch / Vinagreta / Cilantro-limón / Chipotle.",
+          "image": "/images/FiestaMex.webp"
+        },
+        {
+          "id": "bow-texmex",
+          "name": "Bowl Tex-Mex",
+          "price": 9.99,
+          "description": "Bistec o pollo a la plancha, acompañado con frijoles, arroz, pico de gallo, guacamole, maíz dulce y queso amarillo. Servido con crujientes tiras de tortilla y aderezo de su elección. Aderezos: Ranch / Vinagreta / Cilantro-limón / Chipotle.",
+          "imagePosition": "50% 60%",
+          "image": "/images/TexMex.webp"
+        }
+      ]
+    },
+    {
+      "id": "desayunos",
+      "name": "Desayunos",
+      "image": "/images/Desayuno.webp",
+      "imagePosition": "50% 80%",
+      "items": [
+        {
+          "id": "des-rancheros",
+          "name": "Huevos Rancheros",
+          "price": 7.99,
+          "description": "2 huevos al gusto, bañados en una deliciosa salsa ranchera, acompañado de frijoles refritos, queso asado, plátanos y crema.",
+          "imagePosition": "50% 60%",
+          "image": "/images/Ranchero.webp"
+        },
+        {
+          "id": "des-chilaquiles",
+          "name": "Chilaquiles en Salsa Verde",
+          "price": 8.99,
+          "description": "Crujientes totopos de maíz bañados en nuestra salsa verde especial de tomatillo. Servidos con pollo, 1 huevo estrellado, aguacate, crema, queso rallado y cebolla roja encurtida.",
+          "imagePosition": "50% 58%",
+          "image": "/images/Chilaquiles.webp"
+        },
+        {
+          "id": "des-tarros",
+          "name": "Desayuno Tarros",
+          "price": 10.99,
+          "description": "2 Huevos estrellados cubiertos con salsa ranchera, chilaquiles con pollo y salsa verde, acompañados con frijoles refritos, queso asado, plátanos y crema.",
+          "imagePosition": "50% 60%",
+          "image": "/images/HuevosTarro.webp"
+        },
+        {
+          "id": "des-pancakes",
+          "name": "Pancakes",
+          "price": 7.99,
+          "description": "3 pancakes esponjaditos servidos con fruta o nutella y miel.",
+          "imagePosition": "50% 57%",
+          "image": "/images/Pancake.webp"
+        },
+        {
+          "id": "des-mexicana",
+          "name": "Huevos a la Mexicana",
+          "price": 8.99,
+          "description": "2 Huevos revueltos con chorizo mexicano, acompañados con frijoles refritos, queso asado, aguacate, jalapeño asado, plátanos y crema.",
+          "imagePosition": "50% 68%",
+          "image": "/images/HuevosMexi.webp"
+        },
+        {
+          "id": "des-divorciados",
+          "name": "Los Divorciados",
+          "price": 8.99,
+          "description": "2 Huevos estrellados sobre un huarache bañados en salsa roja y verde acompañados con frijoles refritos, queso rallado y crema.",
+          "image": "/images/Divorciados.webp"
+        },
+        {
+          "id": "des-colado",
+          "name": "El Colado (Típico Migueleño)",
+          "price": 7.99,
+          "description": "Tortilla harina de trigo grande, rellena con huevo picado, queso, crema, frijoles, aguacate y plátano frito. Opciones de huevo: Simple, con vegetales, o con jamón.",
+          "imagePosition": "50% 68%",
+          "image": "/images/Colado.webp"
+        },
+        {
+          "id": "des-fruta",
+          "name": "Mini Bowl de Fruta",
+          "price": 2.50,
+          "description": "Fruta puede variar según temporada.",
+          "image": "/images/MiniBowlFrutas.webp"
+        }
+      ]
+    },
+    {
+      "id": "infantil",
+      "name": "Menú Infantil",
+      "image": "/images/Infantil.webp",
+      "imagePosition": "50% 80%",
+      "items": [
+        {
+          "id": "inf-quesadilla",
+          "name": "Quesadilla Infantil",
+          "price": 4.99,
+          "badge": "Incluye jugo",
+          "description": "1 quesadilla de queso, acompañada de papas fritas. Incluye jugo.",
+          "imagePosition": "50% 68%",
+          "image": "/images/QInfantil.webp"
+        },
+        {
+          "id": "inf-nuggets",
+          "name": "Nuggets de Pollo",
+          "price": 4.99,
+          "badge": "Incluye jugo",
+          "description": "5 medallones de pollo, acompañados de papas fritas. Incluye jugo.",
+          "imagePosition": "50% 68%",
+          "image": "/images/Nuggets.webp"
+        },
+        {
+          "id": "inf-nachito",
+          "name": "Nachito",
+          "price": 4.99,
+          "badge": "Incluye jugo",
+          "description": "Totopos de maíz, bañados en queso cheddar con pollo o carne. Incluye jugo.",
+          "image": "/images/nachito.webp"
+        }
+      ]
+    },
+    {
+      "id": "postres",
+      "name": "Postres",
+      "image": "/images/postres.webp",
+      "items": [
+        {
+          "id": "pos-flan",
+          "name": "Flan de Queso",
+          "price": 3.50,
+          "description": "Flan de queso tradicional.",
+          "image": "/images/Flan.webp"
+        },
+        {
+          "id": "pos-arroz",
+          "name": "Arroz con Leche",
+          "price": 3.50,
+          "description": "Arroz con leche tradicional.",
+          "image": "/images/arroz-leche.webp"
+        },
+        {
+          "id": "pos-dia",
+          "name": "Postre del Día",
+          "price": 3.50,
+          "description": "Pregunta por el postre del día.",
+          "image": "/images/postre-dia.webp"
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "name": "Extras",
+      "image": "/images/Extras.webp",
+      "items": [
+        {
+          "id": "ext-carnes",
+          "name": "Especialidades de Carnes (Porción adicional)",
+          "price": 1.00,
+          "description": "Porción adicional de carne: Pastor (Cerdo), Carnitas (Cerdo), Pollo, Chorizo Mexicano (Cerdo/Res), Bistec (Res), Suadero (Res) o Lengua (Res).",
+          "image": "/images/extra-carne.webp",
+          "variants": [
+            { "name": "Pastor (Cerdo)", "price": 1.00 },
+            { "name": "Carnitas (Cerdo)", "price": 1.00 },
+            { "name": "Pollo", "price": 1.00 },
+            { "name": "Chorizo Mexicano (Cerdo/Res)", "price": 1.00 },
+            { "name": "Bistec (Res)", "price": 1.50 },
+            { "name": "Suadero (Res)", "price": 1.50 },
+            { "name": "Lengua (Res)", "price": 1.75 }
+          ]
+        },
+        {
+          "id": "ext-complementos",
+          "name": "Guarniciones y Extras",
+          "price": 0.75,
+          "description": "Complementos adicionales y Haz tu Plato Favorito Tarros (Arroz, frijoles, guacamole, pico de gallo).",
+          "image": "/images/guarniciones.webp",
+          "variants": [
+            { "name": "Orden de Crema", "price": 0.75 },
+            { "name": "Chile Jalapeño Toreado (1)", "price": 1.00 },
+            { "name": "Pico de Gallo", "price": 1.25 },
+            { "name": "Orden de 5 Tortillas", "price": 1.25 },
+            { "name": "Cebolla Asada 1/2", "price": 1.25 },
+            { "name": "Aguacate", "price": 1.50 },
+            { "name": "Cebolla Encurtida", "price": 1.50 },
+            { "name": "Chile Habanero Toreado (2)", "price": 1.50 },
+            { "name": "Orden Arroz", "price": 1.50 },
+            { "name": "Orden Frijoles Fritos", "price": 1.50 },
+            { "name": "Guacamole", "price": 1.75 },
+            { "name": "Orden Papas Fritas", "price": 2.00 },
+            { "name": "Cebolla Asada 1", "price": 2.25 },
+            { "name": "Orden Frijoles Charros", "price": 2.50 },
+            { "name": "Haz tu Plato Favorito Tarros", "price": 5.50 }
+          ]
+        },
+        {
+          "id": "ext-salsas",
+          "name": "Salsas",
+          "price": 0.00,
+          "description": "Salsa Tarros (Caliente), Salsa Chipotle, Habanero Piña, Salsa La Sin Culpa, Salsa El Destapa Caño y Salsa El De Atrás Paga.",
+          "image": "/images/Salsas.webp"
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas Sin Alcohol",
+      "image": "/images/bebidas.webp",
+      "imagePosition": "50% 70%",
+      "items": [
+        {
+          "id": "beb-frescas",
+          "name": "Aguas Frescas (Horchata / Jamaica / Limonada)",
+          "price": 3.00,
+          "description": "Horchata, Jamaica o Limonada. Hazlo doble por +$2.00 (aplica para Horchata, Jamaica y Limonada).",
+          "imagePosition": "50% 68%",
+          "image": "/images/Aguas.webp",
+          "variants": [
+            { "name": "Regular", "price": 3.00 },
+            { "name": "Doble (+$2.00)", "price": 5.00 }
+          ]
+        },
+        {
+          "id": "beb-limonadas-esp",
+          "name": "Limonadas Especiales y Refresco del Día",
+          "price": 3.00,
+          "description": "Limonada Hierba Buena, Limonada Fresa o Refresco del Día.",
+          "imagePosition": "50% 68%",
+          "image": "/images/Limonadas.webp",
+          "variants": [
+            { "name": "Limonada Hierba Buena", "price": 3.00 },
+            { "name": "Limonada Fresa", "price": 3.00 },
+            { "name": "Refresco del Día", "price": 3.00 }
+          ]
+        },
+        {
+          "id": "beb-preparadas",
+          "name": "Bebidas Preparadas Sin Alcohol",
+          "price": 4.50,
+          "description": "Piña Colada, Shirley Temple o Cantarito sin alcohol.",
+          "imagePosition": "50% 65%",
+          "image": "/images/SinAlcohol.webp",
+          "variants": [
+            { "name": "Piña Colada", "price": 4.50 },
+            { "name": "Shirley Temple", "price": 4.50 },
+            { "name": "Cantarito", "price": 4.50 }
+          ]
+        },
+        {
+          "id": "beb-congeladas",
+          "name": "Las Congeladas",
+          "price": 3.50,
+          "description": "Frozen Limonada, Frozen Piña Tropical, Frozen Blue Hawaian o Frozen Chamoyada.",
+          "imagePosition": "50% 58%",
+          "image": "/images/Congeladas.webp",
+          "variants": [
+            { "name": "Frozen Limonada", "price": 3.50 },
+            { "name": "Frozen Piña Tropical", "price": 3.75 },
+            { "name": "Frozen Blue Hawaian", "price": 4.00 },
+            { "name": "Frozen Chamoyada", "price": 4.00 }
+          ]
+        },
+        {
+          "id": "beb-sodas-te",
+          "name": "Sodas y Té Helado",
+          "price": 1.99,
+          "description": "Sodas (Coca Cola Vidrio, Coca Cola Zero, Fanta, Sprite, Uva, Fresa) y Té Helado (Limón / Durazno / Frambuesa).",
+          "imagePosition": "50% 68%",
+          "image": "/images/Sodas.webp"
+        },
+        {
+          "id": "beb-mineral",
+          "name": "Agua Mineral",
+          "price": 1.99,
+          "description": "Agua Mineral natural, Mineral Sabores (Limón / Naranja / Jengibre) o Agua Mineral Preparada.",
+          "imagePosition": "50% 68%",
+          "image": "/images/Mineral.webp",
+          "variants": [
+            { "name": "Agua Mineral / Sabores", "price": 1.99 },
+            { "name": "Agua Mineral Preparada", "price": 2.25 }
+          ]
+        },
+        {
+          "id": "beb-calientes",
+          "name": "Café y Chocolate Tablilla",
+          "price": 2.50,
+          "description": "Café (Incluye 1 Refill) o Chocolate Tablilla.",
+          "imagePosition": "50% 60%",
+          "image": "/images/Cafe.webp",
+          "variants": [
+            { "name": "Café (Incluye 1 Refill)", "price": 2.50 },
+            { "name": "Chocolate Tablilla", "price": 2.50 }
+          ]
+        },
+        {
+          "id": "beb-agua-jugo",
+          "name": "Agua Botella / Jugo Infantil",
+          "price": 1.00,
+          "description": "Agua Botella o Jugo Infantil.",
+          "image": "/images/Agua.webp",
+          "variants": [
+            { "name": "Agua Botella", "price": 1.00 },
+            { "name": "Jugo Infantil", "price": 1.00 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "image": "/images/Cocteles.webp",
+      "imagePosition": "50% 65%",
+      "items": [
+        {
+          "id": "bar-cocteles",
+          "name": "Cócteles",
+          "price": 6.00,
+          "description": "Cantarito, Mulita, Torito, Paloma, Margarita (Tradicional / Fresa / Tamarindo), Mojitos (Tradicional / Fresa / Tamarindo) y Piña Colada.",
+          "imagePosition": "50% 60%",
+          "image": "/images/Cocteles.webp"
+        },
+        {
+          "id": "bar-cervezas-ext",
+          "name": "Cervezas Extranjeras",
+          "price": 3.00,
+          "description": "Corona, Modelo, Dos XX, Tecate, Sol, Ultra y Heineken.",
+          "imagePosition": "50% 65%",
+          "image": "/images/Extranjeras.webp"
+        },
+        {
+          "id": "bar-cervezas-nac",
+          "name": "Cervezas Nacionales",
+          "price": 2.00,
+          "description": "Cervezas nacionales bien frías.",
+          "imagePosition": "50% 63%",
+          "image": "/images/Nacionales.webp",
+          "variants": [
+            { "name": "Pilsener", "price": 2.00 },
+            { "name": "Golden", "price": 2.00 },
+            { "name": "Suprema", "price": 2.50 }
+          ]
+        },
+        {
+          "id": "bar-mix-micheladas",
+          "name": "Mix Micheladas",
+          "price": 2.50,
+          "description": "Precio no incluye cerveza.",
+          "imagePosition": "50% 80%",
+          "image": "/images/MixCheladas.webp",
+          "variants": [
+            { "name": "Tradicional", "price": 2.50 },
+            { "name": "Clamato", "price": 3.00 },
+            { "name": "Tamarindo", "price": 3.50 },
+            { "name": "Mango", "price": 3.50 }
+          ]
+        }
+      ]
+    }
+  ]
+}
