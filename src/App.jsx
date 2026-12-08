@@ -7,9 +7,18 @@ import ContactView from './components/ContactView';
 import DishModal from './components/DishModal';
 import Footer from './components/Footer';
 
+const getInitialPage = () => {
+  const params = new URLSearchParams(window.location.search);
+  const vista = params.get('vista');
+  if (vista === 'menu' || vista === 'contacto' || vista === 'inicio') {
+    return vista;
+  }
+  return 'inicio';
+};
+
 export default function App() {
   const [darkMode, setDarkMode] = useState(false);
-  const [activePage, setActivePage] = useState('inicio');
+  const [activePage, setActivePage] = useState(getInitialPage);
   const [menuTargetCategory, setMenuTargetCategory] = useState(null);
   const [selectedDish, setSelectedDish] = useState(null);
 
@@ -25,6 +34,15 @@ export default function App() {
   const handleNavigate = (page, categoryId = null) => {
     setMenuTargetCategory(categoryId);
     setActivePage(page);
+
+    const url = new URL(window.location);
+    if (page === 'inicio') {
+      url.searchParams.delete('vista');
+    } else {
+      url.searchParams.set('vista', page);
+    }
+    window.history.replaceState({}, '', url);
+
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
